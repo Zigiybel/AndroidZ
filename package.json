@@ -1,0 +1,2 @@
+{"name":"phd-progress","version":"1.0.0","private":true,"scripts":{"sync":"cap sync android","open":"cap open android"},
+"dependencies":{"@capacitor/android":"^6.1.0","@capacitor/core":"^6.1.0"},"devDependencies":{"@capacitor/cli":"^6.1.0"}}
