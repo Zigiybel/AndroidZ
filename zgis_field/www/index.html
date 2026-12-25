@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#06293a">
+<link rel="manifest" href="manifest.webmanifest">
+<title>ZGIS Field</title>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="map"></div>
+
+<header id="top">
+  <img src="icon-192.png" alt="" width="30" height="30">
+  <b>ZGIS Field</b>
+  <span id="gpsinfo">GPS off</span>
+  <button id="btnMenu" aria-label="Layers and data">☰</button>
+</header>
+
+<div id="hint" class="hidden"></div>
+
+<nav id="bar">
+  <button id="btnLocate"><span>◎</span>Locate</button>
+  <button id="btnPoint"><span>●</span>Point</button>
+  <button id="btnLine"><span>⟋</span>Line</button>
+  <button id="btnPoly"><span>⬠</span>Area</button>
+  <button id="btnMeasure"><span>📏</span>Measure</button>
+</nav>
+
+<div id="drawbar" class="hidden">
+  <button id="dUndo">Undo</button><button id="dGps">+ GPS vertex</button><button id="dFinish" class="ok">Finish</button><button id="dCancel">Cancel</button>
+</div>
+
+<aside id="panel" class="hidden">
+  <div class="phead"><b>Layers and data</b><button id="btnClose" aria-label="Close">✕</button></div>
+  <div class="sect">Basemap</div>
+  <select id="basemap">
+    <option>Offline world (built-in)</option><option>OpenStreetMap</option><option>Satellite (Esri)</option><option>Topographic</option>
+  </select>
+  <div class="sect">Layers</div>
+  <div id="layers"></div>
+  <div class="sect">Import</div>
+  <label class="btn">Add file (GeoJSON, KML, CSV)<input id="file" type="file" accept=".geojson,.json,.kml,.csv,.txt" multiple hidden></label>
+  <div class="sect">Field data</div>
+  <div class="row"><button id="btnList">Feature list</button><button id="btnFields">Fields</button></div>
+  <div class="row"><button id="expGeo">Export GeoJSON</button><button id="expCsv">Export CSV</button></div>
+  <button id="btnClear" class="danger">Delete all field data</button>
+  <p class="small">Field data is stored on this phone and works without internet. Export regularly to keep a backup. Positions are WGS 84 (EPSG:4326).</p>
+</aside>
+
+<aside id="list" class="hidden">
+  <div class="phead"><b>Field features</b><button id="btnListClose" aria-label="Close">✕</button></div>
+  <div id="items"></div>
+</aside>
+
+<div id="modal" class="hidden"><form id="form"></form></div>
+<div id="toast" class="hidden"></div>
+
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="vendor/world/world_data.js"></script>
+<script src="vendor/world/offline_base.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

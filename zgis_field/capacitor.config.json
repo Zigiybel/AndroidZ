@@ -1,0 +1,6 @@
+{
+  "appId": "com.zgis.field",
+  "appName": "ZGIS Field",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}

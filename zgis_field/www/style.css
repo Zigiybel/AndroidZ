@@ -1,0 +1,43 @@
+:root{--bg:#06293a;--card:#0c3c52;--acc:#84e8a0;--txt:#eaf4f1;--mut:#9fd9c3;--danger:#ff7b7b}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;font-family:system-ui,-apple-system,Roboto,sans-serif;color:var(--txt);background:var(--bg);overflow:hidden}
+#map{position:absolute;inset:0}
+.hidden{display:none!important}
+button,select,input,textarea{font:inherit}
+button{background:var(--card);color:var(--txt);border:1px solid #1d5a75;border-radius:12px;padding:10px 14px;min-height:44px}
+button.ok{background:var(--acc);color:#06293a;border-color:var(--acc);font-weight:600}
+button.danger{color:var(--danger);border-color:var(--danger);width:100%;margin-top:8px}
+button.on{background:var(--acc);color:#06293a}
+#top{position:absolute;top:0;left:0;right:0;z-index:1000;display:flex;align-items:center;gap:8px;padding:calc(env(safe-area-inset-top) + 6px) 10px 6px;background:rgba(6,41,58,.93)}
+#top img{border-radius:7px}#top b{font-size:17px}
+#gpsinfo{flex:1;text-align:right;font-size:12px;color:var(--mut)}
+#btnMenu{padding:4px 12px;font-size:20px}
+#bar{position:absolute;left:0;right:0;bottom:0;z-index:1000;display:flex;justify-content:space-around;padding:6px 6px calc(env(safe-area-inset-bottom) + 6px);background:rgba(6,41,58,.95)}
+#bar button{flex:1;margin:0 3px;display:flex;flex-direction:column;align-items:center;font-size:12px;padding:6px 2px;background:transparent;border:0}
+#bar button span{font-size:20px;color:var(--acc)}
+#drawbar{position:absolute;left:8px;right:8px;bottom:calc(env(safe-area-inset-bottom) + 74px);z-index:1001;display:flex;gap:6px;justify-content:center}
+#hint{position:absolute;left:10px;right:10px;top:calc(env(safe-area-inset-top) + 52px);z-index:1001;background:var(--acc);color:#06293a;padding:8px 12px;border-radius:12px;font-size:14px;font-weight:600;text-align:center}
+aside{position:absolute;top:0;bottom:0;right:0;width:min(92vw,380px);z-index:1100;background:var(--bg);overflow:auto;padding:calc(env(safe-area-inset-top) + 8px) 14px 20px;box-shadow:-6px 0 24px rgba(0,0,0,.5)}
+.phead{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}.phead b{font-size:18px}
+.sect{margin:16px 0 6px;color:var(--acc);font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:600}
+select,input[type=text],input[type=number],textarea{width:100%;background:#0b3248;color:var(--txt);border:1px solid #1d5a75;border-radius:10px;padding:10px}
+.row{display:flex;gap:8px;margin-bottom:8px}.row button{flex:1}
+.btn{display:block;text-align:center;background:var(--card);border:1px solid #1d5a75;border-radius:12px;padding:12px}
+.layer{display:flex;align-items:center;gap:8px;background:var(--card);border-radius:12px;padding:8px 10px;margin-bottom:6px}
+.layer .nm{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.layer input[type=checkbox]{width:22px;height:22px}
+.layer select{width:auto;max-width:110px;padding:6px}
+.layer button{min-height:36px;padding:4px 10px}
+.small{font-size:12px;color:var(--mut);line-height:1.4}
+#items .it{background:var(--card);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+#items .it b{display:block}#items .it span{font-size:12px;color:var(--mut)}
+#items .it .row{margin:8px 0 0}
+#modal{position:absolute;inset:0;z-index:1300;background:rgba(0,0,0,.6);display:flex;align-items:flex-end}
+#form{width:100%;max-height:88vh;overflow:auto;background:var(--bg);border-radius:18px 18px 0 0;padding:16px 16px calc(env(safe-area-inset-bottom) + 16px)}
+#form h3{margin:0 0 10px}#form label{display:block;margin:10px 0 4px;font-size:13px;color:var(--mut)}
+#toast{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom) + 90px);z-index:1400;background:#000c;color:#fff;padding:10px 16px;border-radius:20px;font-size:14px;max-width:90vw;text-align:center}
+.leaflet-tooltip.zlabel{background:transparent;border:0;box-shadow:none;color:#fff;font-weight:600;text-shadow:0 0 3px #000,0 0 3px #000}
+.leaflet-tooltip.zlabel:before{display:none}
+.gpsdot{width:16px;height:16px;border-radius:50%;background:#2b8cff;border:3px solid #fff;box-shadow:0 0 6px #000a}
+.vtx{width:14px;height:14px;border-radius:50%;background:#ffd84d;border:2px solid #06293a}
+.leaflet-control-zoom{display:none}
